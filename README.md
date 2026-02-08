@@ -13,6 +13,7 @@ Implicit usage means you're using any Next.js functionality and everything "just
 Click the button below to deploy this template to your Netlify account.
 
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/next-platform-starter)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fnext-platform-starter.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fnext-platform-starter?ref=badge_shield)
 
 ## Developing Locally
 
@@ -41,3 +42,7 @@ If your browser doesn't navigate to the site automatically, visit [localhost:888
 ## Resources
 
 - Check out the [Next.js on Netlify docs](https://docs.netlify.com/frameworks/next-js/overview/)
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fnext-platform-starter.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fnext-platform-starter?ref=badge_large)
